@@ -19,3 +19,9 @@ python src/clean_data.py
 python src/run_sql_pipeline.py
 python src/analyze_and_plot.py
 python tests/test_pipeline.py
+
+## Project Deliverables & Live Links
+- **Live Interactive Dashboard:** https://ktuw3msndjhd2k56aundds.streamlit.app/
+- **Power BI Dashboard File:** reports/dashboards/IT_Helpdesk_Dashboard.pbix
+- **Project Documentation (SRS):** docs/SRS_IT_Helpdesk_Ticket_Analysis.docx
+- **Executive Presentation:** docs/HCL_IT_Helpdesk_Presentation.pptx
